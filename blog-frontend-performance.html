@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Performance Basics for Smooth Mobile Experiences — CodeHarbor Works</title>
+  <meta name="description" content="Actionable frontend engineering tips for faster page rendering, reduced layout shift, and lean asset loading on mobile devices.">
+  <meta name="theme-color" content="#0F172A">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="CodeHarbor Works logo" width="38" height="38"><span class="brand-text"><span class="brand-name">CodeHarbor Works</span><span class="brand-sub">Development Studio</span></span></a>
+      <ul class="nav-links">
+        <li><a class="nav-link" href="index.html">Home</a></li><li><a class="nav-link" href="about.html">About</a></li><li><a class="nav-link" href="services.html">Services</a></li><li><a class="nav-link is-active" href="blogs.html">Blogs</a></li>
+        <li class="affiliate-wrap"><button type="button" class="affiliate-trigger" aria-expanded="false" aria-controls="affiliate-popover"><span class="affiliate-dot" aria-hidden="true"></span>Affiliate</button><div class="affiliate-popover" id="affiliate-popover" role="region" aria-label="Affiliate disclosure"><div class="affiliate-popover-title">Affiliate Disclosure</div><p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p></div></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions"><a class="btn btn-primary btn-sm btn-cta-desktop" href="contact.html">Start a Project</a><button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+    </nav>
+  </header>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-head"><a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="34" height="34"><span class="brand-text"><span class="brand-name">CodeHarbor Works</span><span class="brand-sub">Development Studio</span></span></a><button type="button" class="drawer-close" data-drawer-close aria-label="Close navigation menu">&times;</button></div>
+    <ul class="drawer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <div class="drawer-affiliate"><strong>Affiliate Disclosure</strong><p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p></div>
+    <a class="btn btn-primary" href="contact.html">Start a Project</a>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container article-wrap">
+        <ul class="breadcrumb"><li><a href="index.html">Home</a></li><li>/</li><li><a href="blogs.html">Blogs</a></li><li>/</li><li>Performance</li></ul>
+        <span class="eyebrow eyebrow-dark">Performance · By Rohan Kulkarni</span>
+        <h1>Frontend Performance Basics for Smooth Mobile Experiences</h1>
+        <p>Practical engineering habits that keep websites responsive and visually steady even on mid-range smartphones and variable mobile data.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="article-cover">
+        <img src="assets/images/blog-perf.jpg" alt="Laptop and smartphone showing clean dashboard layout in bright studio daylight" width="1200" height="750">
+      </div>
+      <article class="article-wrap article-body" style="padding-bottom:4rem;">
+        <p>Fast interfaces feel trustworthy. When buttons respond instantaneously and pages settle without jumping around, visitors read further and complete actions without frustration. Achieving that responsiveness rarely requires exotic tricks — just disciplined fundamentals.</p>
+
+        <h2>Ship Less JavaScript First</h2>
+        <p>Every extra library must be downloaded, parsed, and executed by the visitor's browser before interactive controls feel responsive. Prefer native HTML elements such as <code>&lt;details&gt;</code> for accordions, load scripts with <code>defer</code>, and audit third-party widgets regularly to remove unused code.</p>
+
+        <h2>Reserve Space for Every Image and Embed</h2>
+        <p>Layout jumps happen when images arrive after text has already painted. Declaring explicit width and height attributes or CSS <code>aspect-ratio</code> boxes lets the browser reserve exact space ahead of time, keeping reading position rock-solid.</p>
+
+        <div class="article-callout">
+          <strong>Remember:</strong> Lazy-load images below the fold, but let the main hero visual load eagerly with high priority so visitors see meaningful content quickly.
+        </div>
+
+        <h2>Optimize Fonts and Typography</h2>
+        <p>Request only the font weights your design genuinely uses, preconnect to font origins, and rely on readable fallback system metrics so text appears right away instead of remaining invisible while webfonts download.</p>
+
+        <h2>Test on Throttled Connections</h2>
+        <p>High-end office laptops hide real bottlenecks. Opening your browser's network throttling and testing directly on a mid-tier Android phone reveals slow image decodes, oversized payloads, and awkward touch targets long before launch.</p>
+
+        <div class="article-nav">
+          <a class="btn btn-secondary btn-sm" href="blog-api-design-best-practices.html">&larr; Previous Article</a>
+          <a class="btn btn-primary btn-sm" href="blog-deployment-checklists.html">Next: Deployment Checklist &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="34" height="34"><span class="brand-text"><span class="brand-name">CodeHarbor Works</span><span class="brand-sub">Development Studio</span></span></a><p class="footer-desc">Independent web, mobile, and backend engineering studio focused on clean architecture, maintainable codebases, and reliable deployments.</p></div>
+        <div class="footer-col"><h4>Navigate</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+        <div class="footer-col"><h4>Legal &amp; Preferences</h4><ul class="footer-links"><li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="cookies-policy.html">Cookies Policy</a></li></ul></div>
+      </div>
+      <div class="footer-affiliate-note"><strong>Affiliate Disclosure:</strong> some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</div>
+      <div class="footer-bottom"><p class="footer-copy">&copy; <span data-year>2026</span> CodeHarbor Works. All rights reserved.</p><div class="footer-legal-pills"><a class="legal-pill" href="terms-and-conditions.html">Terms &amp; Conditions</a><a class="legal-pill" href="privacy-policy.html">Privacy Policy</a><a class="legal-pill" href="cookies-policy.html">Cookies Policy</a><button type="button" class="legal-pill" data-open-cookies>Cookie Preferences</button></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeHarbor Works — Custom Web &amp; Software Development Studio</title>
+  <meta name="description" content="CodeHarbor Works is an independent software and web development studio in Mumbai building maintainable web applications, mobile apps, APIs, and cloud platforms.">
+  <meta name="theme-color" content="#0F172A">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/favicon.svg" alt="CodeHarbor Works logo" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-name">CodeHarbor Works</span>
+          <span class="brand-sub">Development Studio</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a class="nav-link is-active" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link" href="blogs.html">Blogs</a></li>
+        <li class="affiliate-wrap">
+          <button type="button" class="affiliate-trigger" aria-expanded="false" aria-controls="affiliate-popover">
+            <span class="affiliate-dot" aria-hidden="true"></span>
+            Affiliate
+          </button>
+          <div class="affiliate-popover" id="affiliate-popover" role="region" aria-label="Affiliate disclosure">
+            <div class="affiliate-popover-title">Affiliate Disclosure</div>
+            <p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+          </div>
+        </li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm btn-cta-desktop" href="contact.html">Start a Project</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-head">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/favicon.svg" alt="" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-name">CodeHarbor Works</span>
+          <span class="brand-sub">Development Studio</span>
+        </span>
+      </a>
+      <button type="button" class="drawer-close" data-drawer-close aria-label="Close navigation menu">&times;</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="drawer-affiliate">
+      <strong>Affiliate Disclosure</strong>
+      <p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+    </div>
+    <a class="btn btn-primary" href="contact.html">Start a Project</a>
+  </aside>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Mumbai · Full-Stack Engineering Studio</span>
+          <h1>Software engineered to stay <span class="accent-text">fast, clean, and maintainable</span> as you grow.</h1>
+          <p class="hero-lead">CodeHarbor Works partners with founders and product teams to design, build, and launch custom web applications, mobile software, reliable backend APIs, and scalable cloud platforms with complete source-code ownership.</p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="contact.html">Discuss Your Project</a>
+            <a class="btn btn-secondary" href="services.html">Explore Services</a>
+          </div>
+          <div class="hero-tags" aria-label="Core engineering technologies">
+            <span class="tag tag-primary">Web Apps</span>
+            <span class="tag">Mobile Engineering</span>
+            <span class="tag tag-teal">REST &amp; GraphQL APIs</span>
+            <span class="tag">Cloud Deployment</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/images/hero-dev.jpg" alt="Modern software engineering desk with laptop showing cobalt-blue code editor layout, wireframe monitor, and notebook" width="1200" height="750" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="principles-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-teal">Engineering Standards</span>
+          <h2 id="principles-heading">Thoughtful defaults built into every repository.</h2>
+          <p class="lead">Instead of fragile templates or rushed handoffs, we deliver readable codebases that your internal engineers can understand and extend with confidence.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card card-top-blue">
+            <span class="card-index">STANDARD 01</span>
+            <h3>Full Code Ownership</h3>
+            <p>Repositories, deployment scripts, and infrastructure configs are delivered directly to your organization's accounts.</p>
+          </article>
+          <article class="card card-top-teal">
+            <span class="card-index">STANDARD 02</span>
+            <h3>Clear Architecture</h3>
+            <p>We map data models, API boundaries, and failure paths before writing production code to avoid costly rewrites.</p>
+          </article>
+          <article class="card card-top-navy">
+            <span class="card-index">STANDARD 03</span>
+            <h3>Performance Discipline</h3>
+            <p>Lean asset bundles, smart caching, and responsive layouts tailored for real mobile and broadband networks.</p>
+          </article>
+          <article class="card card-top-blue">
+            <span class="card-index">STANDARD 04</span>
+            <h3>Maintainable Documentation</h3>
+            <p>Every handover includes environment setup guides, architecture notes, and clear deployment runbooks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="capabilities-heading">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="eyebrow">Core Services</span>
+            <h2 id="capabilities-heading">End-to-end development services built for real business workflows.</h2>
+            <p class="lead">From initial technical scoping to production launch and ongoing engineering care.</p>
+          </div>
+          <a class="btn btn-secondary" href="services.html">View All Services &rarr;</a>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+            </div>
+            <h3>Custom Web Applications</h3>
+            <p>Responsive dashboards, customer portals, booking engines, and SaaS platforms engineered for clarity and speed.</p>
+            <ul class="check-list">
+              <li>Modern component-driven frontends</li>
+              <li>Role-based authentication flows</li>
+              <li>Accessible responsive interfaces</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="icon-box icon-box-teal">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg>
+            </div>
+            <h3>API &amp; Backend Engineering</h3>
+            <p>Structured REST and GraphQL backends, database schema design, background jobs, and third-party payment integrations.</p>
+            <ul class="check-list">
+              <li>Input validation &amp; error handling</li>
+              <li>Relational data modeling</li>
+              <li>Webhook verification &amp; retries</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </div>
+            <h3>Mobile &amp; Cross-Platform Apps</h3>
+            <p>Focused Android and iOS applications built with clean state management, offline resilience, and smooth navigation.</p>
+            <ul class="check-list">
+              <li>Shared cross-platform codebases</li>
+              <li>Push notifications &amp; sync</li>
+              <li>Store submission preparation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How We Work</span>
+          <h2 id="process-heading">A predictable four-step build cycle.</h2>
+          <p class="lead">Clear milestones, regular browser-clickable previews, and written scope notes keep every project aligned.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <span class="card-index">STEP 01</span>
+            <h3>Discovery &amp; Spec</h3>
+            <p>Clarify user goals, core workflows, integration boundaries, and technical risks before development starts.</p>
+          </article>
+          <article class="card">
+            <span class="card-index">STEP 02</span>
+            <h3>Architecture &amp; UI</h3>
+            <p>Draft database schemas, API contracts, and clean interface layouts so stakeholders can review flows early.</p>
+          </article>
+          <article class="card">
+            <span class="card-index">STEP 03</span>
+            <h3>Iterative Engineering</h3>
+            <p>Ship working increments to a staging environment with automated checks, code reviews, and realistic data testing.</p>
+          </article>
+          <article class="card">
+            <span class="card-index">STEP 04</span>
+            <h3>Launch &amp; Handover</h3>
+            <p>Configure production monitoring, backups, and deployment pipelines alongside full documentation transfer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="blogs-heading">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="eyebrow eyebrow-teal">Engineering Journal</span>
+            <h2 id="blogs-heading">Guides on architecture, APIs, performance, and deployment.</h2>
+            <p class="lead">Practical technical writing created to help teams make grounded engineering decisions.</p>
+          </div>
+          <a class="btn btn-secondary" href="blogs.html">Browse All Articles &rarr;</a>
+        </div>
+        <div class="grid-3">
+          <article class="blog-card">
+            <a class="blog-card-media" href="blog-scalable-architecture.html">
+              <img src="assets/images/blog-arch.jpg" alt="Architectural system flowchart sketch with wooden blocks representing modular software architecture" width="1200" height="750" loading="lazy">
+            </a>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span class="tag tag-primary">Architecture</span>
+                <span>Read guide</span>
+              </div>
+              <h3><a href="blog-scalable-architecture.html">Planning Scalable Web Application Architecture Before Writing Code</a></h3>
+              <p>How to choose clear module boundaries, relational data models, and pragmatic monolith-first structures.</p>
+              <a class="blog-read-more" href="blog-scalable-architecture.html">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a class="blog-card-media" href="blog-api-design-best-practices.html">
+              <img src="assets/images/blog-api.jpg" alt="Developer typing at mechanical keyboard beside clean API node diagrams" width="1200" height="750" loading="lazy">
+            </a>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span class="tag tag-teal">Backend</span>
+                <span>Read guide</span>
+              </div>
+              <h3><a href="blog-api-design-best-practices.html">Designing Predictable REST APIs That Teams Enjoy Integrating</a></h3>
+              <p>Practical conventions for resource naming, validation errors, pagination, versioning, and idempotency.</p>
+              <a class="blog-read-more" href="blog-api-design-best-practices.html">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a class="blog-card-media" href="blog-frontend-performance.html">
+              <img src="assets/images/blog-perf.jpg" alt="Laptop and smartphone showing minimalist web performance layout in bright workspace" width="1200" height="750" loading="lazy">
+            </a>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span class="tag tag-primary">Performance</span>
+                <span>Read guide</span>
+              </div>
+              <h3><a href="blog-frontend-performance.html">Frontend Performance Basics for Smooth Mobile Experiences</a></h3>
+              <p>Actionable ways to cut script bloat, stabilize visual layout shifts, and optimize image delivery.</p>
+              <a class="blog-read-more" href="blog-frontend-performance.html">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-header">
+          <div>
+            <span class="eyebrow">Q &amp; A</span>
+            <h2 id="faq-heading">Common questions about working with us.</h2>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" data-faq-toggle-all aria-expanded="false">Expand All Answers</button>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Who owns the source code and cloud infrastructure once the project ends?</summary>
+            <div class="faq-body">Your company owns all custom source code, design assets, and deployment scripts created for the engagement. Cloud hosting, domain registration, and third-party accounts are set up under your credentials from the beginning.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Can CodeHarbor Works upgrade or refactor an existing slow application?</summary>
+            <div class="faq-body">Yes. We start with a structured technical audit covering architecture bottlenecks, database queries, frontend bundle size, and security hygiene, then propose a phased improvement plan that avoids disrupting live users.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How do you handle project communication and progress updates?</summary>
+            <div class="faq-body">Every build runs in transparent milestones with a shared staging URL you can test directly in your browser. We summarize completed work, upcoming tasks, and any open questions in regular written updates.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you build both web applications and mobile apps?</summary>
+            <div class="faq-body">Yes. Our core capabilities span custom web platforms, SaaS dashboards, REST/GraphQL backend APIs, cross-platform mobile applications, and automated cloud deployment setups.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How can we request a scope estimate for our idea?</summary>
+            <div class="faq-body">Visit our Contact Us page and share a short overview of your goals, key features, and target timeline. We review every brief directly and follow up with scoping questions or a suggested plan.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to plan your next software build?</h2>
+            <p>Share your requirements and our Mumbai engineering desk will respond with clear technical next steps.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a class="btn btn-primary" href="contact.html">Start a Conversation</a>
+            <a class="btn btn-ghost-dark" href="services.html">Explore Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Direct Contact Band (Home, About, Contact ONLY) -->
+  <section class="direct-contact-band" aria-label="Direct contact details">
+    <div class="container dc-layout">
+      <div>
+        <span class="eyebrow eyebrow-teal">Direct Contact</span>
+        <h2>Connect directly with CodeHarbor Works.</h2>
+        <p class="lead">Reach our engineering lead directly for new product builds, technical audits, or architecture consultations.</p>
+      </div>
+      <div class="dc-grid">
+        <div class="dc-card">
+          <div class="dc-label">Contact Name</div>
+          <div class="dc-value">Rohan Kulkarni · CodeHarbor Works</div>
+        </div>
+        <div class="dc-card">
+          <div class="dc-label">Phone (India)</div>
+          <div class="dc-value"><a href="tel:+919820451390">+91 98204 51390</a></div>
+        </div>
+        <div class="dc-card full">
+          <div class="dc-label">Email (Gmail)</div>
+          <div class="dc-value"><a href="mailto:codeharborworks.contact@gmail.com">codeharborworks.contact@gmail.com</a></div>
+        </div>
+        <div class="dc-card full">
+          <div class="dc-label">Studio Address</div>
+          <div class="dc-value">304, Lotus Business Park, Link Road, Andheri West, Mumbai, Maharashtra 400053, India</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="brand-mark" src="assets/favicon.svg" alt="" width="34" height="34">
+            <span class="brand-text">
+              <span class="brand-name">CodeHarbor Works</span>
+              <span class="brand-sub">Development Studio</span>
+            </span>
+          </a>
+          <p class="footer-desc">Independent web, mobile, and backend engineering studio focused on clean architecture, maintainable codebases, and reliable deployments.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal &amp; Preferences</h4>
+          <ul class="footer-links">
+            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="cookies-policy.html">Cookies Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-affiliate-note">
+        <strong>Affiliate Disclosure:</strong> some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span data-year>2026</span> CodeHarbor Works. All rights reserved.</p>
+        <div class="footer-legal-pills" aria-label="Legal policy links">
+          <a class="legal-pill" href="terms-and-conditions.html">Terms &amp; Conditions</a>
+          <a class="legal-pill" href="privacy-policy.html">Privacy Policy</a>
+          <a class="legal-pill" href="cookies-policy.html">Cookies Policy</a>
+          <button type="button" class="legal-pill" data-open-cookies>Cookie Preferences</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

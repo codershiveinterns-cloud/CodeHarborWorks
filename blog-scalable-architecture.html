@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planning Scalable Web Application Architecture Before Writing Code — CodeHarbor Works</title>
+  <meta name="description" content="A practical software architecture guide covering domain boundaries, relational data modeling, and choosing pragmatic modular monoliths.">
+  <meta name="theme-color" content="#0F172A">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/favicon.svg" alt="CodeHarbor Works logo" width="38" height="38">
+        <span class="brand-text"><span class="brand-name">CodeHarbor Works</span><span class="brand-sub">Development Studio</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link is-active" href="blogs.html">Blogs</a></li>
+        <li class="affiliate-wrap">
+          <button type="button" class="affiliate-trigger" aria-expanded="false" aria-controls="affiliate-popover"><span class="affiliate-dot" aria-hidden="true"></span>Affiliate</button>
+          <div class="affiliate-popover" id="affiliate-popover" role="region" aria-label="Affiliate disclosure"><div class="affiliate-popover-title">Affiliate Disclosure</div><p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p></div>
+        </li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm btn-cta-desktop" href="contact.html">Start a Project</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </nav>
+  </header>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-head"><a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="34" height="34"><span class="brand-text"><span class="brand-name">CodeHarbor Works</span><span class="brand-sub">Development Studio</span></span></a><button type="button" class="drawer-close" data-drawer-close aria-label="Close navigation menu">&times;</button></div>
+    <ul class="drawer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <div class="drawer-affiliate"><strong>Affiliate Disclosure</strong><p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p></div>
+    <a class="btn btn-primary" href="contact.html">Start a Project</a>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container article-wrap">
+        <ul class="breadcrumb"><li><a href="index.html">Home</a></li><li>/</li><li><a href="blogs.html">Blogs</a></li><li>/</li><li>Architecture</li></ul>
+        <span class="eyebrow eyebrow-dark">Architecture · By Rohan Kulkarni</span>
+        <h1>Planning Scalable Web Application Architecture Before Writing Code</h1>
+        <p>Why early decisions around domain boundaries, database schemas, and deployment simplicity matter far more than chasing complex distributed systems.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="article-cover">
+        <img src="assets/images/blog-arch.jpg" alt="Architectural system flowchart sketch and modular blocks representing software architecture" width="1200" height="750">
+      </div>
+      <article class="article-wrap article-body" style="padding-bottom:4rem;">
+        <p>Most slowdowns in young software products do not come from insufficient server power. They happen because core features were bolted together without a clear boundary between user interface code, business rules, and data persistence. Spending time sketching a disciplined foundation saves months of refactoring later.</p>
+
+        <h2>Start With a Modular Monolith</h2>
+        <p>Splitting a brand-new product into independent microservices introduces network latency, distributed debugging overhead, and complex deployment coordination. A modular monolith keeps deployment simple inside one repository while organizing business logic into focused folders — such as authentication, billing, notifications, and reporting — with explicit interfaces between them.</p>
+
+        <div class="article-callout">
+          <strong>Key Principle:</strong> Keep deployment units simple until organizational scale or a distinct traffic profile genuinely justifies splitting a service apart.
+        </div>
+
+        <h2>Model Relational Data Carefully</h2>
+        <p>Your database schema is typically the hardest layer to change once live data accumulates. Define foreign keys, clear status enums, timestamps, and unique constraints right inside the database rather than relying solely on frontend form checks. Thoughtful indexes around common filter and join columns keep dashboards responsive as records grow.</p>
+
+        <h2>Separate External Integrations Behind Adapters</h2>
+        <p>Payment gateways, email relays, SMS providers, and storage buckets change over time. Wrapping each external provider behind a small internal adapter module lets you swap vendors, mock calls cleanly during testing, and centralize timeout and retry behavior in one predictable location.</p>
+
+        <h2>Document Failure Paths Early</h2>
+        <p>Happy-path coding is straightforward; production stability comes from asking what happens when a third-party API times out, a webhook arrives twice, or a user submits a form on a weak mobile connection. Designing explicit error states and idempotent write operations keeps data trustworthy from launch day onward.</p>
+
+        <div class="article-nav">
+          <a class="btn btn-secondary btn-sm" href="blogs.html">&larr; Back to All Blogs</a>
+          <a class="btn btn-primary btn-sm" href="blog-api-design-best-practices.html">Next: REST API Design &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="34" height="34"><span class="brand-text"><span class="brand-name">CodeHarbor Works</span><span class="brand-sub">Development Studio</span></span></a><p class="footer-desc">Independent web, mobile, and backend engineering studio focused on clean architecture, maintainable codebases, and reliable deployments.</p></div>
+        <div class="footer-col"><h4>Navigate</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+        <div class="footer-col"><h4>Legal &amp; Preferences</h4><ul class="footer-links"><li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="cookies-policy.html">Cookies Policy</a></li></ul></div>
+      </div>
+      <div class="footer-affiliate-note"><strong>Affiliate Disclosure:</strong> some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</div>
+      <div class="footer-bottom"><p class="footer-copy">&copy; <span data-year>2026</span> CodeHarbor Works. All rights reserved.</p><div class="footer-legal-pills"><a class="legal-pill" href="terms-and-conditions.html">Terms &amp; Conditions</a><a class="legal-pill" href="privacy-policy.html">Privacy Policy</a><a class="legal-pill" href="cookies-policy.html">Cookies Policy</a><button type="button" class="legal-pill" data-open-cookies>Cookie Preferences</button></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
